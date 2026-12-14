@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>서산 육쪽마늘 — 상세페이지 시안(가안)</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{--ink:#2b2118;--sub:#6e6257;--green:#2f7a4b;--leaf:#a8d5a2;--purple:#8a4f7d;--cream:#fbf7f0;--sand:#f3ece0;--line:#e7dfd2}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#ece7df;font-family:Pretendard,"Malgun Gothic",sans-serif;color:var(--ink);word-break:keep-all;line-height:1.55}
+.dp{width:860px;max-width:100%;margin:0 auto;background:#fff;overflow:hidden}
+img{display:block;width:100%}
+.note{background:var(--ink);color:#e9dccb;font-size:15px;text-align:center;padding:12px}
+.note b{color:#fff}
+.sec{padding:110px 60px;text-align:center;position:relative}
+.no{display:inline-block;font-size:17px;font-weight:800;letter-spacing:.2em;color:var(--green);margin-bottom:18px}
+h2{font-size:52px;line-height:1.3;letter-spacing:-.03em;font-weight:800}
+h2 em{font-style:normal;color:var(--green)}
+.lead{font-size:24px;color:var(--sub);margin-top:22px;line-height:1.6}
+.ph{position:relative;border-radius:28px;overflow:hidden;margin-top:56px}
+.ex{position:absolute;right:16px;top:16px;background:rgba(43,33,24,.7);color:#fff;font-size:14px;padding:6px 12px;border-radius:99px;z-index:3}
+.bg-cream{background:var(--cream)}.bg-sand{background:var(--sand)}.bg-ink{background:var(--ink);color:#fff}
+.bg-ink h2{color:#fff}.bg-ink .lead{color:#d8cbb9}.bg-ink h2 em{color:var(--leaf)}
+/* intro */
+.intro{position:relative;color:#fff;text-align:center}
+.intro img{height:1160px;object-fit:cover}
+.intro::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,20,10,.78) 0%,rgba(30,20,10,.12) 45%,rgba(30,20,10,.1) 62%,rgba(30,20,10,.85) 100%)}
+.intro .t{position:absolute;left:0;right:0;top:110px;z-index:2}
+.intro .eb{font-size:18px;letter-spacing:.24em;font-weight:800;color:var(--leaf)}
+.intro h1{font-size:74px;line-height:1.2;letter-spacing:-.03em;margin-top:22px;font-weight:800}
+.intro h1 em{font-style:normal;color:#f3c9e6}
+.intro .b{position:absolute;left:0;right:0;bottom:70px;z-index:2;font-size:26px;color:#f1e8dc}
+.intro .b b{color:#fff}
+.pills{display:flex;justify-content:center;gap:14px;margin-top:28px}
+.pills span{border:2px solid rgba(255,255,255,.75);border-radius:99px;padding:10px 24px;font-size:22px;font-weight:700}
+/* points */
+.pts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px}
+.pts div{background:#fff;border:2px solid var(--line);border-radius:22px;padding:30px 18px}
+.pts b{display:block;font-size:44px;color:var(--purple);font-weight:800}
+.pts strong{display:block;font-size:24px;margin:6px 0}
+.pts span{font-size:18px;color:var(--sub)}
+.small{font-size:16px;color:var(--sub);margin-top:16px}
+/* full-bleed moving */
+.mv{position:relative;width:860px;margin:56px 0 0 -60px}
+.mv video,.mv img{width:860px;height:600px;object-fit:cover;display:block}
+.mv .cap{position:absolute;left:0;right:0;bottom:0;padding:70px 40px 28px;background:linear-gradient(0deg,rgba(30,20,10,.78),rgba(30,20,10,0));color:#fff;font-size:30px;font-weight:800;text-align:center}
+/* timeline */
+.tl{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:48px}
+.tl div{background:#fff;border-radius:20px;padding:24px 10px;box-shadow:0 8px 22px rgba(43,33,24,.07)}
+.tl b{display:block;font-size:30px;color:var(--green)}
+.tl span{font-size:18px;color:var(--sub)}
+/* steps */
+.stp{margin-top:20px}.stp .tx{padding:30px 10px 10px}
+.stp .k{font-size:19px;font-weight:800;color:var(--green);letter-spacing:.12em}
+.stp h3{font-size:38px;line-height:1.3;margin:8px 0 10px}.stp p{font-size:22px;color:var(--sub)}
+/* storage */
+.store{display:grid;gap:16px;margin-top:44px;text-align:left}
+.store div{display:flex;gap:22px;align-items:center;background:#fff;border:2px solid var(--line);border-radius:22px;padding:24px 28px}
+.store i{flex:none;width:64px;height:64px;border-radius:18px;background:var(--sand);display:flex;align-items:center;justify-content:center;font-size:32px;font-style:normal}
+.store b{display:block;font-size:26px}.store span{font-size:20px;color:var(--sub)}
+/* gift */
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:36px}
+.chips span{background:#fff;border:2px solid var(--line);border-radius:99px;padding:12px 24px;font-size:21px;font-weight:700}
+/* reviews */
+.rv{display:grid;gap:18px;margin-top:50px}
+.rv .r{display:flex;gap:24px;align-items:center;text-align:left;background:#fff;border:2px dashed #cdbfa9;border-radius:24px;padding:24px 30px}
+.rv .r img{width:110px;height:110px;border-radius:18px;object-fit:cover;flex:none}
+.rv .stars{color:#e9a23b;font-size:20px;letter-spacing:2px}.rv .stars small{font-size:14px;color:#a89a88;letter-spacing:0}
+.rv .q{font-size:22px;font-weight:700;line-height:1.45;margin:4px 0}
+.rv .who{font-size:16px;color:var(--sub)}
+.ad{margin-top:18px;font-size:17px;color:var(--sub)}
+/* info */
+.info{text-align:left;padding:80px 60px}
+.info h3{font-size:30px;margin-bottom:20px}
+.info table{width:100%;border-collapse:collapse;font-size:19px}
+.info th{width:240px;background:#f6f2eb;text-align:left;padding:16px 18px;border-top:1px solid var(--line);font-weight:700}
+.info td{padding:16px 18px;border-top:1px solid var(--line);color:var(--sub)}
+.info tr:last-child th,.info tr:last-child td{border-bottom:1px solid var(--line)}
+.info small{color:#a89a88}
+.end{position:relative;color:#fff;text-align:center}
+.end img{height:760px;object-fit:cover}
+.end::after{content:"";position:absolute;inset:0;background:rgba(30,20,10,.6)}
+.end .t{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.end h2{color:#fff;font-size:60px}
+.end p{font-size:24px;margin-top:18px;color:#efe3d3}
+.foot{font-size:13px;color:#8a7f73;text-align:center;padding:26px 30px 40px;background:#fff;line-height:1.7}
+@media(max-width:860px){.mv{width:100vw;margin-left:-60px}.mv video,.mv img{width:100%;height:auto;aspect-ratio:860/600}}
+</style>
+</head>
+<body>
+<div class="dp">
+<div class="note"><b>지원용 상세페이지 시안(가안)</b> · 이지엠 유통 공식 페이지 아님 · 사진·영상은 예시 · 가격·중량·생산자는 입사 후 확정</div>
+
+<section class="intro">
+  <img src="img/g1_hero.jpg" alt="">
+  <div class="ex">예시 이미지</div>
+  <div class="t">
+    <div class="eb">SEOSAN 6-CLOVE GARLIC</div>
+    <h1>한 통에 여섯 쪽,<br><em>서산 육쪽마늘</em></h1>
+    <div class="pills"><span>국산 · 충남 서산</span><span>산지 직송</span></div>
+  </div>
+  <div class="b">알이 굵고 단단한 <b>한지형 마늘</b>을 밭에서 바로 보내 드립니다</div>
+</section>
+
+<section class="sec bg-cream">
+  <span class="no">01 · 육쪽마늘</span>
+  <h2>쪼개 보면 압니다,<br><em>여섯 쪽이 꽉 찬</em> 통마늘</h2>
+  <p class="lead">한 통에 굵은 쪽이 여섯 개 안팎으로 들어차<br>까기 쉽고, 요리할 때 손이 덜 갑니다.</p>
+  <div class="ph"><img src="img/g2_cloves.jpg" alt="" style="height:700px;object-fit:cover"><div class="ex">예시 이미지</div></div>
+  <div class="pts">
+    <div><b>6</b><strong>굵은 쪽</strong><span>한 통에 여섯 쪽 안팎</span></div>
+    <div><b>향</b><strong>진한 맛</strong><span>알싸하고 진한 마늘 향</span></div>
+    <div><b>단단</b><strong>오래 두고</strong><span>속이 단단해 보관이 쉬움</span></div>
+  </div>
+  <p class="small">※ 한지형(육쪽) 마늘의 일반적인 특징입니다. 실제 크기·쪽 수는 작황에 따라 다릅니다.</p>
+</section>
+
+<section class="sec">
+  <span class="no">02 · 자란 곳</span>
+  <h2>서산의 밭에서<br><em>겨울을 나고</em> 6월에 거둡니다</h2>
+  <p class="lead">가을에 심어 추운 겨울을 땅속에서 견디고,<br>초여름에 캐서 그늘에서 천천히 말립니다.</p>
+  <div class="ph"><img src="img/g3_field.jpg" alt="" style="height:520px;object-fit:cover"><div class="ex">예시 이미지</div></div>
+  <div class="tl">
+    <div><b>10월</b><span>씨마늘 심기</span></div>
+    <div><b>겨울</b><span>땅속에서 월동</span></div>
+    <div><b>6월</b><span>수확</span></div>
+    <div><b>그늘</b><span>자연 건조</span></div>
+  </div>
+  <div class="mv"><video src="mv/v_bundles.mp4" poster="mv/v_bundles.jpg" autoplay muted loop playsinline></video><div class="ex">예시 영상</div><div class="cap">바람 잘 드는 그늘에서 천천히</div></div>
+  <p class="small">※ 재배·수확 시기는 한지형 마늘의 일반 일정입니다. 실제 농가 일정은 입사 후 확인합니다.</p>
+</section>
+
+<section class="sec bg-sand">
+  <span class="no">03 · 이렇게 드세요</span>
+  <h2>나누고, 까고, 다지면<br><em>밥상이 달라집니다</em></h2>
+  <div class="stp"><div class="mv" style="margin-top:44px"><video src="mv/v_split.mp4" poster="mv/v_split.jpg" autoplay muted loop playsinline></video><div class="ex">예시 영상</div></div><div class="tx"><div class="k">TIP 1</div><h3>통마늘은 쪽을 나눠 쓰기</h3><p>필요한 만큼만 떼어 쓰고, 나머지는 통째로 두면 오래갑니다.</p></div></div>
+  <div class="stp"><div class="mv"><video src="mv/v_crush.mp4" poster="mv/v_crush.jpg" autoplay muted loop playsinline></video><div class="ex">예시 영상</div></div><div class="tx"><div class="k">TIP 2</div><h3>칼 옆면으로 꾹 눌러 까기</h3><p>한 번 눌러 주면 껍질이 쉽게 벗겨집니다.</p></div></div>
+  <div class="stp"><div class="mv"><video src="mv/v_chop.mp4" poster="mv/v_chop.jpg" autoplay muted loop playsinline></video><div class="ex">예시 영상</div></div><div class="tx"><div class="k">TIP 3</div><h3>잘게 다져 바로 넣기</h3><p>찌개·나물·양념장에, 다지자마자 넣으면 향이 살아납니다.</p></div></div>
+  <div class="stp"><div class="mv"><img src="img/g5_cooking.jpg" alt=""><div class="ex">예시 이미지</div></div><div class="tx"><div class="k">TIP 4</div><h3>고기 구울 때 통으로 한 줌</h3><p>노릇하게 구우면 알싸함은 줄고 고소함은 올라옵니다.</p></div></div>
+</section>
+
+<section class="sec">
+  <span class="no">04 · 보관법</span>
+  <h2>가장 많이 묻는 그 질문,<br><em>마늘 보관법</em></h2>
+  <p class="lead">네이버에서 「깐마늘 보관법」「통마늘 보관법」을<br>많이 찾으셔서 정리했습니다.</p>
+  <div class="ph"><img src="img/g8_storage.jpg" alt="" style="height:460px;object-fit:cover"><div class="ex">예시 이미지</div></div>
+  <div class="store">
+    <div><i>🧄</i><p><b>통마늘</b><span>망에 담아 바람 잘 드는 서늘한 그늘에 걸어 두세요</span></p></div>
+    <div><i>🥣</i><p><b>깐마늘</b><span>물기를 닦아 밀폐 용기에 담아 냉장 보관</span></p></div>
+    <div><i>❄️</i><p><b>다진마늘</b><span>한 번 쓸 만큼 얇게 나눠 냉동하면 꺼내 쓰기 편해요</span></p></div>
+  </div>
+</section>
+
+<section class="sec bg-cream">
+  <span class="no">05 · 선물</span>
+  <h2>김장철 · 명절에<br><em>든든한 선물</em></h2>
+  <p class="lead">부모님 댁 김장, 명절 인사에<br>깔끔한 상자에 담아 보내 드립니다.</p>
+  <div class="ph"><img src="img/g6_box.jpg" alt="" style="height:520px;object-fit:cover"><div class="ex">예시 이미지 · 포장은 입사 후 확정</div></div>
+  <div class="chips"><span>김장철</span><span>설 · 추석 선물</span><span>부모님 댁</span><span>회사 단체 선물</span></div>
+</section>
+
+<section class="sec">
+  <span class="no">06 · 후기</span>
+  <h2>먼저 드셔 본 분들의<br><em>이야기</em></h2>
+  <div class="rv">
+    <div class="r"><img src="img/g7_peeled.jpg" alt=""><div><div class="stars">★★★★★ <small>예시</small></div><div class="q">「알이 굵어서 까기 편했어요. 김장할 때 넉넉히 썼습니다.」</div><div class="who">50대 주부 · 3kg 구매 · 후기 예시</div></div></div>
+    <div class="r"><img src="img/g5_cooking.jpg" alt=""><div><div class="stars">★★★★★ <small>예시</small></div><div class="q">「고기 구울 때 같이 구웠는데 향이 진하네요.」</div><div class="who">30대 직장인 · 1kg 구매 · 후기 예시</div></div></div>
+    <div class="r"><img src="img/g6_box.jpg" alt=""><div><div class="stars">★★★★★ <small>예시</small></div><div class="q">「부모님 댁으로 보냈는데 포장이 깔끔하다고 좋아하셨어요.」</div><div class="who">40대 · 선물 구매 · 후기 예시</div></div></div>
+  </div>
+  <p class="ad">※ 위 후기는 이해를 돕기 위한 <b>가상 예시 문구</b>입니다. 실제 페이지에는 실제 구매 후기만 싣습니다.</p>
+</section>
+
+<section class="info bg-cream">
+  <h3>상품 정보 제공 고시 (농수산물)</h3>
+  <table>
+    <tr><th>품명 · 중량</th><td>서산 육쪽마늘 (통마늘) 1kg / 2kg / 3kg <small>(예시)</small></td></tr>
+    <tr><th>생산자</th><td>입사 후 확정 (산지 농가)</td></tr>
+    <tr><th>원산지</th><td>국산 (충남 서산)</td></tr>
+    <tr><th>생산연도 · 포장일</th><td>2026년산 · 포장일 별도 표기 <small>(예시)</small></td></tr>
+    <tr><th>보관방법</th><td>통마늘: 서늘한 그늘에 걸어 보관 · 깐마늘: 냉장</td></tr>
+    <tr><th>상품구성</th><td>통마늘 ○kg</td></tr>
+    <tr><th>소비자상담</th><td>회사 대표번호 <small>(입사 후 기재)</small></td></tr>
+  </table>
+</section>
+
+<section class="end">
+  <img src="img/g4_harvest.jpg" alt="">
+  <div class="ex">예시 이미지</div>
+  <div class="t">
+    <h2>오늘 저녁,<br>마늘 한 쪽 더</h2>
+    <p>서산 밭에서 식탁까지, 그대로 보내 드립니다</p>
+  </div>
+</section>
+<div class="foot">SDJ가 이지엠 유통 지원용으로 만든 상세페이지 시안(가안)입니다. 이지엠 유통의 공식 자료가 아니며,<br>이미지는 AI로 만든 예시 그림, 영상은 Pexels 무료 소스입니다. 가격·중량·생산자·고시 정보는 입사 후 실제 상품 정보로 확정합니다.</div>
+</div>
+</body>
+</html>
